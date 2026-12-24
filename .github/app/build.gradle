@@ -1,0 +1,12 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.cloudykitty.theme'
+    compileSdk 34
+    defaultConfig {
+        applicationId "com.cloudykitty.theme"
+        minSdk 26
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+    }
+}
